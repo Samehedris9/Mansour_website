@@ -1,0 +1,6 @@
+{
+  "name": "C.MANSOUR Swimming Academy",
+  "description": "C.MANSOUR Swimming Academy Management Platform with bilingual Arabic RTL / English LTR support, GPS coach attendance, scheduling, courses, video library, events, and CMS.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
